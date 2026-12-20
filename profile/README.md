@@ -1,10 +1,10 @@
 <div align="center">
 
   <img
-    src="https://github.com/isaacgbr-studio.png"
-    width="100"
-    alt="Projetaê"
-  />
+  src="https://github.com/projetae-dev.png"
+  width="100"
+  alt="Projetaê"
+/>
 
   <h3>Projetaê</h3>
 
